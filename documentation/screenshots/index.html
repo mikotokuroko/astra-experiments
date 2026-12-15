@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>The Ninth Bell · Gameplay gallery</title>
+<link rel="icon" href="../../public/crest.svg">
+<style>
+:root{--ink:#ece3d3;--gold:#d2b385;--soft:#b6afa6;--rule:#3e3931;--paper:#101114}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink);font:17px/1.5 Georgia,serif}
+body{margin:0}
+header,main,footer{max-width:1510px;margin:auto;padding-inline:clamp(17px,4.9vw,76px)}
+header{padding-block:clamp(32px,7vw,87px) 24px;text-align:center}
+header img{height:59px}
+h1,h2,p{margin:0;font-weight:400}
+h1{font-size:clamp(28px,4.9vw,64px);text-transform:uppercase;letter-spacing:.113em;margin:.3em 0}
+p{color:var(--soft);max-width:61ch;margin-inline:auto}
+header p{margin-bottom:19px}
+a,button,summary{color:inherit;font:inherit;cursor:pointer}
+a{color:var(--gold);text-underline-offset:.27em}
+label,a.small,h2 small,footer,dialog button,dialog a,#count{font:12px/1.45 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.14em}
+h2{font-size:clamp(23px,2.5vw,35px);margin-top:45px;margin-bottom:16px;border-bottom:1px solid var(--rule);padding-bottom:11px}
+h2 small{margin-right:20px;color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(17px,2vw,32px) clamp(11px,1.6vw,27px)}
+button{background:none;border:none;padding:0}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.grid button{text-align:left;display:flex;flex-flow:column;min-width:0}
+.grid button img{width:100%;aspect-ratio:8/5;object-fit:contain;background:#090a0b}
+.grid span{margin-top:7px;font-size:clamp(15px,1.4vw,20px)}
+.grid button:hover span,summary:hover{color:var(--gold)}
+details{margin-top:47px;border-block:1px solid var(--rule);padding-block:23px}
+summary{color:var(--gold);font-size:clamp(18px,2vw,25px)}
+summary::marker{font-size:16px}
+details p{margin:9px 0 26px}
+footer{color:var(--soft);padding-block:30px 48px;line-height:1.8;letter-spacing:.065em}
+dialog{background:#0c0c0e;margin:auto;padding:0;color:var(--ink);border:1px solid var(--rule);max-width:99vw;width:max-content;max-height:100dvh}
+dialog::backdrop{background:#050507f5}
+dialog img{display:block;width:min(97vw,134vh,1680px);height:auto;max-height:calc(100dvh - 80px);object-fit:contain}
+dialog nav{display:flex;gap:17px;align-items:center;justify-content:space-between;padding:12px clamp(11px,1.6vw,25px)}
+dialog button,dialog a,#count{color:var(--gold);text-decoration:none}
+dialog button{padding:9px 2px}
+dialog button:hover,dialog a:hover{color:white}
+#caption{font-size:clamp(14px,1.5vw,21px);margin-right:auto}
+dialog button:disabled{color:#746751;cursor:default}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:880px){
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #count,dialog a{display:none} dialog button{letter-spacing:.06em}
+}
+@media(max-width:570px){
+ html{font-size:16px} .grid{grid-template-columns:minmax(0,1fr)}
+ h2 small{display:none} dialog nav{flex-wrap:wrap;gap:5px 14px}
+ #caption{width:100%;font-size:17px} dialog img{max-height:calc(100dvh - 129px)}
+}
+</style>
+</head>
+<body>
+<header>
+  <img src="../../public/crest.svg" alt="" width="59" height="59">
+  <h1>The Ninth Bell</h1>
+  <p>Scenes from a journey through the valley. Choose a frame to enlarge it, use the arrow keys to move through the gallery and press Escape to return.</p>
+  <a class="small" href="../The%20Ninth%20Bell.mp4">Watch the first flight with sound</a>
+</header>
+<main>
+ <section id="frames"></section>
+ <details id="story">
+   <summary>Reveal the puzzle solution and the ending</summary>
+   <p>These frames include the family records and the final journey home.</p>
+   <div id="spoilers"></div>
+ </details>
+ <noscript>Open the JPEG files in this folder directly to see the captured frames.</noscript>
+</main>
+<footer>The game ran locally in Chrome. The capture used keyboard and mouse input with a stepped simulation clock. The movie follows the same opening in real time.</footer>
+<dialog id="viewer" aria-labelledby="caption">
+  <img id="full" alt="">
+  <nav aria-label="Frame navigation">
+    <div id="caption" aria-live="polite"></div>
+    <div id="count"></div>
+    <a id="original" href="01-title.jpg" target="_blank" rel="noopener">Full size</a>
+    <button id="prev">← Back</button><button id="next">Next →</button>
+    <button id="close" autofocus>Close</button>
+  </nav>
+</dialog>
+<script>
+const groups=[
+ ['Rookglass',[
+  ['01-title','The estate of House Orrel'],['01b-storm','At the edge of the storm'],['02-rookglass','The broken crown'],
+  ['02b-the-terrace','Under the arch'],['03-amber-eye','Sable watches'],['04-sable','On the terrace'],
+  ['05-terrace','The returning heir'],['06-recognition','Recognition'],['07-mount','Into the saddle']
+ ]],
+ ['First flight',[
+  ['08-perched','At the brink'],['09-takeoff','Leaving the terrace'],['10-downstroke','First downstroke'],
+  ['11-ravine','The ravine'],['11b-the-arch','The Widow’s Span'],['11c-the-keystone','Below the keystone'],
+  ['12-beneath-the-span','Beneath the arch'],
+  ['12b-crossing','Across the water'],['13-priory-approach','The Drowned Priory'],['13b-approach','The approach'],
+  ['14-flare','Braking over the court'],['14b-touchdown','Touchdown'],['15-drowned-priory','Among the ruins'],
+  ['15b-the-court','The open court'],['15c-the-passage','A passage in the east cloister'],
+  ['15d-the-water-stair','The water stair'],['15e-the-flooded-chapel','The flooded chapel']
+ ]],
+ ['Below the waterline',[
+  ['16-iron-lift','The iron lift'],['17-descent','The descent'],['17b-lower-shaft','The lower shaft'],
+  ['18-sepulchre','The sepulchre'],['20-register','A locked register'],['21-catches','The catches hold']
+ ]],
+ ['The valley from above',[
+  ['36-forest','Above the pines'],['37-in-cloud','Inside the cloud bank'],['37b-updraft','A break in the weather'],
+  ['38-above-the-clouds','Above the clouds'],['38b-western-ridge','The western ridge'],['39-descent','Into the valley'],
+  ['40-rookglass','Rookglass from the air'],['41-river','The river road'],['42-hawking','Low over the lake'],
+  ['43-lake','The flooded valley'],['44-shore','The far shore'],['44b-reflection','A reflection in the water'],
+  ['45-in-profile','Sable in profile']
+ ]],
+ ['Playing the game',[
+  ['26-pause','A pause in the story'],['27-settings','Settings'],['28-controls','Controls']
+ ]],
+ ['The house records',[
+  ['46-letter','A letter on the terrace'],['46b-message','To the last of our house'],['46c-wax','The wax seal'],
+  ['47-gallery','The ancestral hall'],['48-study','An open register'],['48b-oath','Terms of succession'],
+  ['15f-the-ferryman','The ferryman’s stone'],['15g-the-account','Before the bells'],
+  ['49-portrait','Oil on canvas'],['49b-vesper','A name on the canvas'],['19-ledger','The keeper’s ledger'],
+  ['19b-the-sketch','Nine teeth'],['22-aligned','The restored signet']
+ ]],
+ ['The missing name',[
+  ['23-gate','The gate opens'],['23b-the-branch','The missing branch'],['23c-restoration','The inscription returns'],
+  ['24-family-tree','Nine names'],['25-the-bell','The buried bell'],['25b-ascent','The ascent']
+ ]],
+ ['Homeward',[
+  ['29-release','Release'],['30-sable-returns','Over the ruined cloister'],['31-choice','Sable’s choice'],
+  ['32-homeward','The flight home'],['33-belfry','The crown alight'],['34-ending','The last toll'],
+  ['35-free-flight','Back at the estate']
+ ]]
+]
+const byId=id=>document.getElementById(id)
+const story=byId('story'), viewer=byId('viewer'), entries=[]
+let index=0, safeCount=0
+groups.forEach(([title,scenes],group)=>{
+  const host=byId(group<5?'frames':'spoilers')
+  const heading=document.createElement('h2')
+  const part=document.createElement('small')
+  part.textContent=['I','II','III','IV','V','VI','VII','VIII'][group]
+  heading.append(part,title)
+  const grid=document.createElement('div')
+  grid.className='grid'
+  host.append(heading,grid)
+  for(const [name,caption] of scenes){
+    const button=document.createElement('button')
+    const image=document.createElement('img'), label=document.createElement('span')
+    const n=entries.length
+    entries.push({src:name+'.jpg',caption})
+    image.alt=''
+    image.loading='lazy'
+    image.src=entries[n].src
+    label.textContent=caption
+    button.append(image,label)
+    button.addEventListener('click',()=>{show(n);viewer.showModal()})
+    grid.append(button)
+  }
+  if(group===4)safeCount=entries.length
+})
+function show(n){
+  const length=story.open?entries.length:safeCount
+  if(n<0||n>=length)return
+  index=n
+  const frame=entries[n]
+  byId('full').src=byId('original').href=frame.src
+  byId('full').alt=byId('caption').textContent=frame.caption
+  byId('count').textContent=(n+1)+' / '+length
+  byId('prev').disabled=n===0
+  byId('next').disabled=n===length-1
+}
+byId('prev').onclick=()=>show(index-1)
+byId('next').onclick=()=>show(index+1)
+byId('close').onclick=()=>viewer.close()
+viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close()})
+viewer.addEventListener('keydown',e=>{
+  if(e.key==='ArrowRight')show(index+1)
+  if(e.key==='ArrowLeft')show(index-1)
+})
+</script>
+</body>
+</html>
+

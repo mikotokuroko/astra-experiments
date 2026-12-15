@@ -1,0 +1,7 @@
+{
+  "type": "module",
+  "name": "ninth-bell-offline-assets",
+  "private": true,
+  "description": "Optional build-time texture preparation only",
+  "dependencies": { "sharp":"0.35.5" }
+}

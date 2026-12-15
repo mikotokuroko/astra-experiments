@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <meta name="theme-color" content="#0b1118"/>
+  <meta name="description" content="A returning heir, a solitary dragon and the missing bell of House Orrel."/>
+  <link rel="icon" href="./crest.svg" type="image/svg+xml"/>
+  <link rel="preload" as="image" type="image/webp" href="./assets/environments/binding.webp" fetchpriority="high"/>
+  <title>The Ninth Bell</title>
+  <script type="module" crossorigin src="./assets/index-C6u_uisT.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/engine-DxbB6yaK.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-Rf0b-CEX.css">
+</head>
+<body>
+  <main id="experience">
+    <canvas id="world" tabindex="0" aria-label="The Ninth Bell. Press H for controls."></canvas>
+    <div id="cinema" aria-hidden="true"></div>
+    <section id="arrival" hidden aria-label="The Ninth Bell">
+      <div class="titleblock">
+        <div class="heraldry" data-crest></div>
+        <h1><small>The</small>Ninth Bell</h1>
+        <div class="rule" aria-hidden="true"><span></span></div>
+        <button class="enter" data-command="enter" id="begin">Enter</button>
+      </div>
+      <div class="corners">
+        <button class="mutebtn" data-command="mute" aria-label="Sound" title="Sound · M"></button>
+        <button class="cog" data-command="options" aria-label="Settings" title="Settings"></button>
+      </div>
+    </section>
+    <div id="hud" hidden>
+      <div id="travel"></div>
+      <div id="caption" aria-live="polite"></div>
+      <div id="verb"></div>
+      <div id="hints"></div>
+      <div id="wayfinder"></div>
+      <div id="skipper"></div>
+      <div id="engraving"></div>
+    </div>
+    <section id="book" hidden></section>
+    <section id="menu" hidden aria-label="Menu"></section>
+    <div id="curtain" aria-hidden="true"></div>
+    <section id="loading" aria-live="polite">
+      <div class="binding" aria-hidden="true"></div>
+      <div class="imprint">
+        <p id="status">House Orrel</p>
+        <div class="loading-rule" role="progressbar" aria-label="Preparing the valley" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="progress"></i></div>
+        <button id="retry" hidden>Try again</button>
+      </div>
+    </section>
+  </main>
+  <noscript>The Ninth Bell requires JavaScript and a modern browser with WebGL 2.</noscript>
+</body>
+</html>

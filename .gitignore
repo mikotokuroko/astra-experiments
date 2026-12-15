@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+.cache/
+.sites/
+*.blend1
+*.blend2
+/documentation/*.mp4
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example

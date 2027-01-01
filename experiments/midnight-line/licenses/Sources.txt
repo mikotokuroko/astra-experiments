@@ -1,0 +1,56 @@
+Midnight Line / Overline · Highwater
+
+Highwater adds a new model of the estuary, two Cycles miniature renders,
+sixteen furnished interiors, an original Blender air-conditioning unit, new
+facades and rainfall. It uses the original sound, signs, cast and rail artwork.
+
+Moon Quay
+
+Both versions reuse the Rainline models, surfaces, sound banks and record sides.
+Overline adds an upper walk, an observatory, transit, characters, signage and
+audio positioning. Its moving advertisement shows the ceramic display model
+made for this project using the existing CC0 cast base. The recording and scan
+credits below apply to both versions.
+
+The station, district, ferry, signage, artwork, music, sound design, clothing,
+body animation, and surface and weather programs were made for this film.
+The train-window artwork and the original surface samples were generated for the
+project with OpenAI image tools. The walkable port uses original 3D geometry.
+
+The facial bases derive from the CC0 MakeHuman HM08 mesh and facial controls.
+The upstream authors include Data Collection AB, Joel Palmius, Jonas Hauquier
+and Manuel Bastioni. https://github.com/makehumancommunity/makehuman
+Kloofendal Overcast (Pure Sky) by Greg Zaal, Poly Haven, CC0.
+https://polyhaven.com/a/kloofendal_overcast_puresky
+
+Manrope, Noto Sans JP and Oxanium are distributed under SIL OFL 1.1.
+Complete licence texts accompany the project and are embedded in the offline file.
+The two record sides, High Water and Six Metres, are original compositions.
+No reference game assets, analytics or live services are used.
+
+The Rainline Blender assemblies, lettering and wayfinding are original work.
+Rainline uses four CC0 materials prepared from these scans.
+Asphalt 033 and Wood 060 · ambientCG · https://ambientcg.com/a/Asphalt033 · https://ambientcg.com/a/Wood060
+Concrete Wall 006 · Charlotte Baglioni and Dario Barresi · https://polyhaven.com/a/concrete_wall_006
+Rusty Metal 02 · Rob Tuytel · https://polyhaven.com/a/rusty_metal_02
+
+Rainline stereo field recordings · edited from CC0 contributions on Freesound.
+https://creativecommons.org/publicdomain/zero/1.0/
+Japan_Tokyo_Inside_Train_Engine_Buzzing_Rattling_Footsteps.wav by RutgerMuller · https://freesound.org/people/RutgerMuller/sounds/364885/
+bound_for_osaka.aif by Heigh-hoo · https://freesound.org/people/Heigh-hoo/sounds/17204/
+Raining In the City Ambience by RyanKingArt · https://freesound.org/people/RyanKingArt/sounds/607228/
+Cars Passing By — Urban Night Ambience by Bakstad · https://freesound.org/people/Bakstad/sounds/823549/
+Rain on Concrete by DBlover · https://freesound.org/people/DBlover/sounds/483580/
+Rain on tin roof, dripping onto tin window sills by stecman · https://freesound.org/people/stecman/sounds/569313/
+070916 Machine room air fan 1.wav by thaighaudio · https://freesound.org/people/thaighaudio/sounds/349686/
+DinerKitchen.wav by ViaTorci · https://freesound.org/people/ViaTorci/sounds/66790/
+bubble lapping  wave on concrete pier by bruno.auzet · https://freesound.org/people/bruno.auzet/sounds/838025/
+Water sounds in small harbour.wav by Rimmer · https://freesound.org/people/Rimmer/sounds/648339/
+Large Ship Engine Idle by Suhuy · https://freesound.org/people/Suhuy/sounds/715171/
+Diesel engine 1.WAV by Sandermotions · https://freesound.org/people/Sandermotions/sounds/328615/
+back of ferry boat.wav by mrmayo · https://freesound.org/people/mrmayo/sounds/74916/
+Footsteps on Tile by jtnewlin13 · https://freesound.org/people/jtnewlin13/sounds/349865/
+footsteps pavement street by Yuval · https://freesound.org/people/Yuval/sounds/205817/
+Metal Footsteps by SoftDistortionFX · https://freesound.org/people/SoftDistortionFX/sounds/398937/
+Splashing Footsteps Shallow Water by ChristopherJngs · https://freesound.org/people/ChristopherJngs/sounds/861369/
+ship engine.wav by monotraum · https://freesound.org/people/monotraum/sounds/253606/
